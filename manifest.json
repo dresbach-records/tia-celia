@@ -1,0 +1,23 @@
+
+{
+  "name": "Padaria Tia Célia",
+  "short_name": "Tia Célia",
+  "description": "53 anos de tradição em Taquara/RS",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAF7F2",
+  "theme_color": "#7A2E2E",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3081/3081918.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3081/3081918.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

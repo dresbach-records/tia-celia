@@ -1,0 +1,8 @@
+
+{
+  "name": "Padaria Tia Célia - Portal de Tradição",
+  "description": "Site institucional e administrativo para a Padaria Tia Célia em Taquara/RS, com foco em SEO local, tortas artesanais e gestão de pedidos via WhatsApp.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
