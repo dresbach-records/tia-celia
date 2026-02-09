@@ -160,4 +160,4 @@ Este projeto foi desenvolvido com foco em qualidade, performance e fidelidade à
 Projeto de uso exclusivo da Padaria Tia Célia.
 Todos os direitos reservados.
 
-TechLab — tecnologia com identidade, propósito e resultado.
+TechLab — tecnologia com identidade, propósito e resultado.# tia-celia
